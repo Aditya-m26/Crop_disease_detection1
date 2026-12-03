@@ -1,0 +1,13 @@
+tensorflow
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+pillow
+imagehash
+tqdm
+
+fastapi
+uvicorn
+python-multipart
