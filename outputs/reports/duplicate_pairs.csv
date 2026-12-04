@@ -1,0 +1,15 @@
+class_a,file_a,class_b,file_b,hash_distance,same_md5,cross_class
+Bacterial Pustule,BP (27).jpg,Frogeye Leaf Spot,Frogeye LS (100).jpg,12,False,True
+Bacterial Pustule,BP (4).jpg,Frogeye Leaf Spot,Frogeye LS (81).jpg,12,False,True
+Bacterial Pustule,BP (78).jpg,Healty,Healthy (89).jpg,12,False,True
+Bacterial Pustule,BP (85).jpg,Sudden Death Syndrome,Sudden DS (53).jpg,12,False,True
+Frogeye Leaf Spot,Frogeye LS (103).jpg,Target Leaf Spot,Target LS (95).jpg,12,False,True
+Frogeye Leaf Spot,Frogeye LS (22).jpg,Sudden Death Syndrome,Sudden DS (49).jpg,12,False,True
+Frogeye Leaf Spot,Frogeye LS (63).jpg,Healty,Healthy (44).jpg,12,False,True
+Rust,Rust (24).jpg,Target Leaf Spot,Target LS (9).jpg,12,False,True
+Rust,Rust (38).jpg,Sudden Death Syndrome,Sudden DS (6).jpg,12,False,True
+Target Leaf Spot,Target LS (70).jpg,Yellow Mosaic,YM (76).jpg,12,False,True
+Bacterial Pustule,BP (64).jpg,Bacterial Pustule,BP (65).jpg,12,False,False
+Rust,Rust (22).jpg,Rust,Rust (23).jpg,12,False,False
+Sudden Death Syndrome,Sudden DS (58).jpg,Sudden Death Syndrome,Sudden DS (61).jpg,12,False,False
+Yellow Mosaic,YM (69).jpg,Yellow Mosaic,YM (82).jpg,12,False,False

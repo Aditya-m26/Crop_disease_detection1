@@ -1,0 +1,6 @@
+file,true_class,predicted_class,confidence
+BP (37).jpg,Bacterial Pustule,Frogeye Leaf Spot,0.532
+Frogeye LS (62).jpg,Frogeye Leaf Spot,Bacterial Pustule,0.836
+Frogeye LS (63).jpg,Frogeye Leaf Spot,Bacterial Pustule,0.674
+Healthy (92).jpg,Healthy Soybean Leaf,Bacterial Pustule,0.758
+YM (101).jpg,Yellow Mosaic,Frogeye Leaf Spot,0.814

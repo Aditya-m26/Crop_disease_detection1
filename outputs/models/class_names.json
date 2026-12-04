@@ -1,0 +1,14 @@
+{
+  "class_folders": [
+    "Healty",
+    "Bacterial Pustule",
+    "Frogeye Leaf Spot",
+    "Yellow Mosaic"
+  ],
+  "class_names": [
+    "Healthy Soybean Leaf",
+    "Bacterial Pustule",
+    "Frogeye Leaf Spot",
+    "Yellow Mosaic"
+  ]
+}

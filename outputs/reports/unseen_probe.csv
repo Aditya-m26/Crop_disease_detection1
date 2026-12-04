@@ -1,0 +1,331 @@
+class_folder,file,predicted_class,score
+Rust,Rust (1).jpg,Bacterial Pustule,0.957195
+Rust,Rust (10).jpg,Bacterial Pustule,0.98932475
+Rust,Rust (100).jpg,Bacterial Pustule,0.93498755
+Rust,Rust (101).jpg,Bacterial Pustule,0.9811024
+Rust,Rust (102).jpg,Bacterial Pustule,0.55102813
+Rust,Rust (103).jpg,Bacterial Pustule,0.9840142
+Rust,Rust (104).jpg,Bacterial Pustule,0.9999994
+Rust,Rust (105).jpg,Bacterial Pustule,0.9999492
+Rust,Rust (106).jpg,Bacterial Pustule,0.9953454
+Rust,Rust (107).jpg,Bacterial Pustule,0.99915063
+Rust,Rust (108).jpg,Bacterial Pustule,0.99699736
+Rust,Rust (109).jpg,Bacterial Pustule,0.99967575
+Rust,Rust (11).jpg,Healthy Soybean Leaf,0.57736564
+Rust,Rust (110).jpg,Yellow Mosaic,0.86976737
+Rust,Rust (12).jpg,Bacterial Pustule,0.87048817
+Rust,Rust (13).jpg,Yellow Mosaic,0.9142326
+Rust,Rust (14).jpg,Bacterial Pustule,0.96441066
+Rust,Rust (15).jpg,Yellow Mosaic,0.3692826
+Rust,Rust (16).jpg,Healthy Soybean Leaf,0.65934503
+Rust,Rust (17).jpg,Healthy Soybean Leaf,0.7674986
+Rust,Rust (18).jpg,Bacterial Pustule,0.99919134
+Rust,Rust (19).jpg,Bacterial Pustule,0.5537811
+Rust,Rust (2).jpg,Yellow Mosaic,0.60136527
+Rust,Rust (20).jpg,Bacterial Pustule,0.98065627
+Rust,Rust (21).jpg,Healthy Soybean Leaf,0.941361
+Rust,Rust (22).jpg,Healthy Soybean Leaf,0.9935551
+Rust,Rust (23).jpg,Healthy Soybean Leaf,0.9851542
+Rust,Rust (24).jpg,Bacterial Pustule,0.6859719
+Rust,Rust (25).jpg,Bacterial Pustule,0.99967885
+Rust,Rust (26).jpg,Healthy Soybean Leaf,0.8062653
+Rust,Rust (27).jpg,Bacterial Pustule,0.9996772
+Rust,Rust (28).jpg,Bacterial Pustule,0.99992335
+Rust,Rust (29).jpg,Bacterial Pustule,0.99422354
+Rust,Rust (3).jpg,Bacterial Pustule,0.9997913
+Rust,Rust (30).jpg,Bacterial Pustule,0.9999329
+Rust,Rust (31).jpg,Bacterial Pustule,0.9999217
+Rust,Rust (32).jpg,Bacterial Pustule,0.99990225
+Rust,Rust (33).jpg,Bacterial Pustule,0.9999957
+Rust,Rust (34).jpg,Bacterial Pustule,0.9842815
+Rust,Rust (35).jpg,Bacterial Pustule,0.99024653
+Rust,Rust (36).jpg,Bacterial Pustule,0.9997471
+Rust,Rust (37).jpg,Bacterial Pustule,0.6014596
+Rust,Rust (38).jpg,Bacterial Pustule,0.9631437
+Rust,Rust (39).jpg,Bacterial Pustule,0.89375734
+Rust,Rust (4).jpg,Bacterial Pustule,0.67752165
+Rust,Rust (40).jpg,Bacterial Pustule,0.9775454
+Rust,Rust (41).jpg,Bacterial Pustule,0.99778396
+Rust,Rust (42).jpg,Frogeye Leaf Spot,0.92967623
+Rust,Rust (43).jpg,Bacterial Pustule,0.9989417
+Rust,Rust (44).jpg,Bacterial Pustule,0.99617356
+Rust,Rust (45).jpg,Bacterial Pustule,0.8954845
+Rust,Rust (46).jpg,Frogeye Leaf Spot,0.9991074
+Rust,Rust (47).jpg,Bacterial Pustule,0.5949474
+Rust,Rust (48).jpg,Bacterial Pustule,0.87182474
+Rust,Rust (49).jpg,Bacterial Pustule,0.479008
+Rust,Rust (5).jpg,Healthy Soybean Leaf,0.99160963
+Rust,Rust (50).jpg,Bacterial Pustule,0.9999548
+Rust,Rust (51).jpg,Bacterial Pustule,0.9618731
+Rust,Rust (52).jpg,Bacterial Pustule,0.93351763
+Rust,Rust (53).jpg,Bacterial Pustule,0.9997763
+Rust,Rust (54).jpg,Bacterial Pustule,0.99994016
+Rust,Rust (55).jpg,Bacterial Pustule,0.9907733
+Rust,Rust (56).jpg,Bacterial Pustule,0.99945515
+Rust,Rust (57).jpg,Bacterial Pustule,0.9991555
+Rust,Rust (58).jpg,Bacterial Pustule,0.99962306
+Rust,Rust (59).jpg,Bacterial Pustule,0.9987789
+Rust,Rust (6).jpg,Bacterial Pustule,0.9147757
+Rust,Rust (60).jpg,Bacterial Pustule,0.9921788
+Rust,Rust (61).jpg,Yellow Mosaic,0.97044677
+Rust,Rust (62).jpg,Frogeye Leaf Spot,0.56371707
+Rust,Rust (63).jpg,Frogeye Leaf Spot,0.83578044
+Rust,Rust (64).jpg,Frogeye Leaf Spot,0.9999745
+Rust,Rust (65).jpg,Frogeye Leaf Spot,0.651831
+Rust,Rust (66).jpg,Bacterial Pustule,0.9451123
+Rust,Rust (67).jpg,Bacterial Pustule,0.93748206
+Rust,Rust (68).jpg,Frogeye Leaf Spot,0.54917157
+Rust,Rust (69).jpg,Bacterial Pustule,0.5086689
+Rust,Rust (7).jpg,Bacterial Pustule,0.7796883
+Rust,Rust (70).jpg,Frogeye Leaf Spot,0.99859494
+Rust,Rust (71).jpg,Yellow Mosaic,0.57389474
+Rust,Rust (72).jpg,Yellow Mosaic,0.9269463
+Rust,Rust (73).jpg,Frogeye Leaf Spot,0.4537266
+Rust,Rust (74).jpg,Frogeye Leaf Spot,0.8052531
+Rust,Rust (75).jpg,Yellow Mosaic,0.57296836
+Rust,Rust (76).jpg,Yellow Mosaic,0.9990283
+Rust,Rust (77).jpg,Yellow Mosaic,0.8402879
+Rust,Rust (78).jpg,Bacterial Pustule,0.48906794
+Rust,Rust (79).jpg,Yellow Mosaic,0.9997956
+Rust,Rust (8).jpg,Bacterial Pustule,0.978229
+Rust,Rust (80).jpg,Yellow Mosaic,0.6889085
+Rust,Rust (81).jpg,Bacterial Pustule,0.53692293
+Rust,Rust (82).jpg,Yellow Mosaic,0.95877475
+Rust,Rust (83).jpg,Yellow Mosaic,0.42195138
+Rust,Rust (84).jpg,Yellow Mosaic,0.5517309
+Rust,Rust (85).jpg,Frogeye Leaf Spot,0.97383976
+Rust,Rust (86).jpg,Frogeye Leaf Spot,0.9985904
+Rust,Rust (87).jpg,Frogeye Leaf Spot,0.5123334
+Rust,Rust (88).jpg,Bacterial Pustule,0.996326
+Rust,Rust (89).jpg,Yellow Mosaic,0.617128
+Rust,Rust (9).jpg,Bacterial Pustule,0.9780939
+Rust,Rust (90).jpg,Yellow Mosaic,0.779172
+Rust,Rust (91).jpg,Bacterial Pustule,0.62507087
+Rust,Rust (92).jpg,Bacterial Pustule,0.9457547
+Rust,Rust (93).jpg,Bacterial Pustule,0.7235029
+Rust,Rust (94).jpg,Yellow Mosaic,0.49023506
+Rust,Rust (95).jpg,Yellow Mosaic,0.7654589
+Rust,Rust (96).jpg,Frogeye Leaf Spot,0.991227
+Rust,Rust (97).jpg,Frogeye Leaf Spot,0.9578579
+Rust,Rust (98).jpg,Frogeye Leaf Spot,0.9772569
+Rust,Rust (99).jpg,Frogeye Leaf Spot,0.9445691
+Sudden Death Syndrome,Sudden DS (1).jpg,Frogeye Leaf Spot,0.99972683
+Sudden Death Syndrome,Sudden DS (10).jpg,Frogeye Leaf Spot,0.98640615
+Sudden Death Syndrome,Sudden DS (100).jpg,Frogeye Leaf Spot,0.9189578
+Sudden Death Syndrome,Sudden DS (101).jpg,Frogeye Leaf Spot,0.9469695
+Sudden Death Syndrome,Sudden DS (102).jpg,Frogeye Leaf Spot,0.92009175
+Sudden Death Syndrome,Sudden DS (103).jpg,Frogeye Leaf Spot,0.9998708
+Sudden Death Syndrome,Sudden DS (104).jpg,Frogeye Leaf Spot,0.9999746
+Sudden Death Syndrome,Sudden DS (105).jpg,Frogeye Leaf Spot,0.9999156
+Sudden Death Syndrome,Sudden DS (106).jpg,Frogeye Leaf Spot,0.95834965
+Sudden Death Syndrome,Sudden DS (107).jpg,Frogeye Leaf Spot,0.9999678
+Sudden Death Syndrome,Sudden DS (108).jpg,Frogeye Leaf Spot,0.9993556
+Sudden Death Syndrome,Sudden DS (109).jpg,Frogeye Leaf Spot,0.9999962
+Sudden Death Syndrome,Sudden DS (11).jpg,Bacterial Pustule,0.97647244
+Sudden Death Syndrome,Sudden DS (110).jpg,Frogeye Leaf Spot,0.99999046
+Sudden Death Syndrome,Sudden DS (12).jpg,Frogeye Leaf Spot,0.9923569
+Sudden Death Syndrome,Sudden DS (13).jpg,Bacterial Pustule,0.5236612
+Sudden Death Syndrome,Sudden DS (14).jpg,Frogeye Leaf Spot,0.69481736
+Sudden Death Syndrome,Sudden DS (15).jpg,Bacterial Pustule,0.5238851
+Sudden Death Syndrome,Sudden DS (16).jpg,Frogeye Leaf Spot,0.99911433
+Sudden Death Syndrome,Sudden DS (17).jpg,Frogeye Leaf Spot,0.9994622
+Sudden Death Syndrome,Sudden DS (18).jpg,Frogeye Leaf Spot,0.9985886
+Sudden Death Syndrome,Sudden DS (19).jpg,Frogeye Leaf Spot,0.99808264
+Sudden Death Syndrome,Sudden DS (2).jpg,Frogeye Leaf Spot,0.99992096
+Sudden Death Syndrome,Sudden DS (20).jpg,Frogeye Leaf Spot,0.99984646
+Sudden Death Syndrome,Sudden DS (21).jpg,Frogeye Leaf Spot,0.9999167
+Sudden Death Syndrome,Sudden DS (22).jpg,Frogeye Leaf Spot,0.99995565
+Sudden Death Syndrome,Sudden DS (23).jpg,Frogeye Leaf Spot,0.9867791
+Sudden Death Syndrome,Sudden DS (24).jpg,Frogeye Leaf Spot,0.9986633
+Sudden Death Syndrome,Sudden DS (25).jpg,Frogeye Leaf Spot,0.99983454
+Sudden Death Syndrome,Sudden DS (26).jpg,Frogeye Leaf Spot,0.99994445
+Sudden Death Syndrome,Sudden DS (27).jpg,Frogeye Leaf Spot,0.9999999
+Sudden Death Syndrome,Sudden DS (28).jpg,Frogeye Leaf Spot,0.99996495
+Sudden Death Syndrome,Sudden DS (29).jpg,Bacterial Pustule,0.5868853
+Sudden Death Syndrome,Sudden DS (3).jpg,Frogeye Leaf Spot,0.99997735
+Sudden Death Syndrome,Sudden DS (30).jpg,Frogeye Leaf Spot,0.99841857
+Sudden Death Syndrome,Sudden DS (31).jpg,Frogeye Leaf Spot,0.985482
+Sudden Death Syndrome,Sudden DS (32).jpg,Frogeye Leaf Spot,0.99979717
+Sudden Death Syndrome,Sudden DS (33).jpg,Frogeye Leaf Spot,0.99999976
+Sudden Death Syndrome,Sudden DS (34).jpg,Frogeye Leaf Spot,0.9961055
+Sudden Death Syndrome,Sudden DS (35).jpg,Frogeye Leaf Spot,0.99798846
+Sudden Death Syndrome,Sudden DS (36).jpg,Frogeye Leaf Spot,0.99802434
+Sudden Death Syndrome,Sudden DS (37).jpg,Frogeye Leaf Spot,0.9986853
+Sudden Death Syndrome,Sudden DS (38).jpg,Frogeye Leaf Spot,0.9715307
+Sudden Death Syndrome,Sudden DS (39).jpg,Frogeye Leaf Spot,0.97657406
+Sudden Death Syndrome,Sudden DS (4).jpg,Frogeye Leaf Spot,0.9968785
+Sudden Death Syndrome,Sudden DS (40).jpg,Frogeye Leaf Spot,0.9989102
+Sudden Death Syndrome,Sudden DS (41).jpg,Frogeye Leaf Spot,0.99991095
+Sudden Death Syndrome,Sudden DS (42).jpg,Frogeye Leaf Spot,0.9716769
+Sudden Death Syndrome,Sudden DS (43).jpg,Frogeye Leaf Spot,0.99982786
+Sudden Death Syndrome,Sudden DS (44).jpg,Frogeye Leaf Spot,0.9915139
+Sudden Death Syndrome,Sudden DS (45).jpg,Frogeye Leaf Spot,0.99989855
+Sudden Death Syndrome,Sudden DS (46).jpg,Frogeye Leaf Spot,0.9984059
+Sudden Death Syndrome,Sudden DS (47).jpg,Frogeye Leaf Spot,0.99816626
+Sudden Death Syndrome,Sudden DS (48).jpg,Frogeye Leaf Spot,0.99990666
+Sudden Death Syndrome,Sudden DS (49).jpg,Frogeye Leaf Spot,0.99993575
+Sudden Death Syndrome,Sudden DS (5).jpg,Frogeye Leaf Spot,0.9100814
+Sudden Death Syndrome,Sudden DS (50).jpg,Frogeye Leaf Spot,0.99980193
+Sudden Death Syndrome,Sudden DS (51).jpg,Frogeye Leaf Spot,0.99999225
+Sudden Death Syndrome,Sudden DS (52).jpg,Frogeye Leaf Spot,0.99966073
+Sudden Death Syndrome,Sudden DS (53).jpg,Frogeye Leaf Spot,0.9999926
+Sudden Death Syndrome,Sudden DS (54).jpg,Frogeye Leaf Spot,0.99962425
+Sudden Death Syndrome,Sudden DS (55).jpg,Frogeye Leaf Spot,0.999995
+Sudden Death Syndrome,Sudden DS (56).jpg,Frogeye Leaf Spot,0.9667937
+Sudden Death Syndrome,Sudden DS (57).jpg,Frogeye Leaf Spot,0.92925656
+Sudden Death Syndrome,Sudden DS (58).jpg,Frogeye Leaf Spot,0.9998864
+Sudden Death Syndrome,Sudden DS (59).jpg,Frogeye Leaf Spot,0.9998672
+Sudden Death Syndrome,Sudden DS (6).jpg,Frogeye Leaf Spot,0.9983191
+Sudden Death Syndrome,Sudden DS (60).jpg,Frogeye Leaf Spot,0.9996928
+Sudden Death Syndrome,Sudden DS (61).jpg,Frogeye Leaf Spot,0.99987805
+Sudden Death Syndrome,Sudden DS (62).jpg,Frogeye Leaf Spot,0.99815756
+Sudden Death Syndrome,Sudden DS (63).jpg,Frogeye Leaf Spot,0.9988832
+Sudden Death Syndrome,Sudden DS (64).jpg,Frogeye Leaf Spot,0.998198
+Sudden Death Syndrome,Sudden DS (65).jpg,Frogeye Leaf Spot,0.93689495
+Sudden Death Syndrome,Sudden DS (66).jpg,Frogeye Leaf Spot,0.9999987
+Sudden Death Syndrome,Sudden DS (67).jpg,Frogeye Leaf Spot,0.9999567
+Sudden Death Syndrome,Sudden DS (68).jpg,Frogeye Leaf Spot,0.9998716
+Sudden Death Syndrome,Sudden DS (69).jpg,Frogeye Leaf Spot,0.9886595
+Sudden Death Syndrome,Sudden DS (7).jpg,Frogeye Leaf Spot,0.981679
+Sudden Death Syndrome,Sudden DS (70).jpg,Frogeye Leaf Spot,0.9229157
+Sudden Death Syndrome,Sudden DS (71).jpg,Frogeye Leaf Spot,0.9996917
+Sudden Death Syndrome,Sudden DS (72).jpg,Frogeye Leaf Spot,0.9999287
+Sudden Death Syndrome,Sudden DS (73).jpg,Frogeye Leaf Spot,0.9999987
+Sudden Death Syndrome,Sudden DS (74).jpg,Frogeye Leaf Spot,0.99981076
+Sudden Death Syndrome,Sudden DS (75).jpg,Frogeye Leaf Spot,0.99991095
+Sudden Death Syndrome,Sudden DS (76).jpg,Frogeye Leaf Spot,0.99999654
+Sudden Death Syndrome,Sudden DS (77).jpg,Frogeye Leaf Spot,0.9987179
+Sudden Death Syndrome,Sudden DS (78).jpg,Frogeye Leaf Spot,0.6806266
+Sudden Death Syndrome,Sudden DS (79).jpg,Frogeye Leaf Spot,0.9999914
+Sudden Death Syndrome,Sudden DS (8).jpg,Frogeye Leaf Spot,0.99999976
+Sudden Death Syndrome,Sudden DS (80).jpg,Frogeye Leaf Spot,0.9955354
+Sudden Death Syndrome,Sudden DS (81).jpg,Frogeye Leaf Spot,0.87065023
+Sudden Death Syndrome,Sudden DS (82).jpg,Frogeye Leaf Spot,0.9995524
+Sudden Death Syndrome,Sudden DS (83).jpg,Frogeye Leaf Spot,0.96717227
+Sudden Death Syndrome,Sudden DS (84).jpg,Frogeye Leaf Spot,0.9836075
+Sudden Death Syndrome,Sudden DS (85).jpg,Frogeye Leaf Spot,0.9978048
+Sudden Death Syndrome,Sudden DS (86).jpg,Frogeye Leaf Spot,0.9998872
+Sudden Death Syndrome,Sudden DS (87).jpg,Bacterial Pustule,0.5649541
+Sudden Death Syndrome,Sudden DS (88).jpg,Frogeye Leaf Spot,0.9995332
+Sudden Death Syndrome,Sudden DS (89).jpg,Frogeye Leaf Spot,0.9999956
+Sudden Death Syndrome,Sudden DS (9).jpg,Frogeye Leaf Spot,0.99973196
+Sudden Death Syndrome,Sudden DS (90).jpg,Frogeye Leaf Spot,0.9994752
+Sudden Death Syndrome,Sudden DS (91).jpg,Frogeye Leaf Spot,0.99996483
+Sudden Death Syndrome,Sudden DS (92).jpg,Frogeye Leaf Spot,0.991829
+Sudden Death Syndrome,Sudden DS (93).jpg,Frogeye Leaf Spot,0.99891126
+Sudden Death Syndrome,Sudden DS (94).jpg,Frogeye Leaf Spot,0.99739254
+Sudden Death Syndrome,Sudden DS (95).jpg,Bacterial Pustule,0.8665743
+Sudden Death Syndrome,Sudden DS (96).jpg,Frogeye Leaf Spot,0.9999838
+Sudden Death Syndrome,Sudden DS (97).jpg,Frogeye Leaf Spot,0.99994445
+Sudden Death Syndrome,Sudden DS (98).jpg,Frogeye Leaf Spot,0.999711
+Sudden Death Syndrome,Sudden DS (99).jpg,Frogeye Leaf Spot,0.9989213
+Target Leaf Spot,Target LS (1).jpg,Bacterial Pustule,0.8373406
+Target Leaf Spot,Target LS (10).jpg,Bacterial Pustule,0.9305338
+Target Leaf Spot,Target LS (100).jpg,Healthy Soybean Leaf,0.92585427
+Target Leaf Spot,Target LS (101).jpg,Bacterial Pustule,0.9999924
+Target Leaf Spot,Target LS (102).jpg,Bacterial Pustule,0.9798313
+Target Leaf Spot,Target LS (103).jpg,Bacterial Pustule,0.9159614
+Target Leaf Spot,Target LS (104).jpg,Bacterial Pustule,0.9999944
+Target Leaf Spot,Target LS (105).jpg,Bacterial Pustule,0.9976544
+Target Leaf Spot,Target LS (106).jpg,Bacterial Pustule,0.99937004
+Target Leaf Spot,Target LS (107).jpg,Bacterial Pustule,0.99871075
+Target Leaf Spot,Target LS (108).jpg,Bacterial Pustule,0.9960431
+Target Leaf Spot,Target LS (109).jpg,Bacterial Pustule,0.99323106
+Target Leaf Spot,Target LS (11).jpg,Bacterial Pustule,0.9889003
+Target Leaf Spot,Target LS (110).jpg,Bacterial Pustule,0.85962486
+Target Leaf Spot,Target LS (12).jpg,Yellow Mosaic,0.8889615
+Target Leaf Spot,Target LS (13).jpg,Bacterial Pustule,0.97515523
+Target Leaf Spot,Target LS (14).jpg,Bacterial Pustule,0.98705226
+Target Leaf Spot,Target LS (15).jpg,Yellow Mosaic,0.5554215
+Target Leaf Spot,Target LS (16).jpg,Bacterial Pustule,0.9725614
+Target Leaf Spot,Target LS (17).jpg,Bacterial Pustule,0.5104858
+Target Leaf Spot,Target LS (18).jpg,Bacterial Pustule,0.9827574
+Target Leaf Spot,Target LS (19).jpg,Frogeye Leaf Spot,0.9953668
+Target Leaf Spot,Target LS (2).jpg,Frogeye Leaf Spot,0.63972914
+Target Leaf Spot,Target LS (20).jpg,Bacterial Pustule,0.949616
+Target Leaf Spot,Target LS (21).jpg,Bacterial Pustule,0.9106222
+Target Leaf Spot,Target LS (22).jpg,Yellow Mosaic,0.6204421
+Target Leaf Spot,Target LS (23).jpg,Bacterial Pustule,0.72205806
+Target Leaf Spot,Target LS (24).jpg,Bacterial Pustule,0.6481961
+Target Leaf Spot,Target LS (25).jpg,Bacterial Pustule,0.98460937
+Target Leaf Spot,Target LS (26).jpg,Bacterial Pustule,0.86332315
+Target Leaf Spot,Target LS (27).jpg,Healthy Soybean Leaf,0.80367774
+Target Leaf Spot,Target LS (28).jpg,Yellow Mosaic,0.4581577
+Target Leaf Spot,Target LS (29).jpg,Bacterial Pustule,0.6359508
+Target Leaf Spot,Target LS (3).jpg,Frogeye Leaf Spot,0.6431966
+Target Leaf Spot,Target LS (30).jpg,Bacterial Pustule,0.96165305
+Target Leaf Spot,Target LS (31).jpg,Healthy Soybean Leaf,0.7087138
+Target Leaf Spot,Target LS (32).jpg,Bacterial Pustule,0.8002374
+Target Leaf Spot,Target LS (33).jpg,Bacterial Pustule,0.98210204
+Target Leaf Spot,Target LS (34).jpg,Bacterial Pustule,0.82675934
+Target Leaf Spot,Target LS (35).jpg,Bacterial Pustule,0.49345264
+Target Leaf Spot,Target LS (36).jpg,Bacterial Pustule,0.9595115
+Target Leaf Spot,Target LS (37).jpg,Bacterial Pustule,0.86441445
+Target Leaf Spot,Target LS (38).jpg,Bacterial Pustule,0.9980907
+Target Leaf Spot,Target LS (39).jpg,Bacterial Pustule,0.9974383
+Target Leaf Spot,Target LS (4).jpg,Bacterial Pustule,0.99986374
+Target Leaf Spot,Target LS (40).jpg,Bacterial Pustule,0.9922678
+Target Leaf Spot,Target LS (41).jpg,Bacterial Pustule,0.96355003
+Target Leaf Spot,Target LS (42).jpg,Yellow Mosaic,0.85099393
+Target Leaf Spot,Target LS (43).jpg,Yellow Mosaic,0.7018887
+Target Leaf Spot,Target LS (44).jpg,Bacterial Pustule,0.90469205
+Target Leaf Spot,Target LS (45).jpg,Bacterial Pustule,0.9318597
+Target Leaf Spot,Target LS (46).jpg,Bacterial Pustule,0.9764841
+Target Leaf Spot,Target LS (47).jpg,Bacterial Pustule,0.9996841
+Target Leaf Spot,Target LS (48).jpg,Bacterial Pustule,0.9902659
+Target Leaf Spot,Target LS (49).jpg,Bacterial Pustule,0.9977012
+Target Leaf Spot,Target LS (5).jpg,Bacterial Pustule,0.9812904
+Target Leaf Spot,Target LS (50).jpg,Bacterial Pustule,0.64469683
+Target Leaf Spot,Target LS (51).jpg,Bacterial Pustule,0.89736927
+Target Leaf Spot,Target LS (52).jpg,Bacterial Pustule,0.9999999
+Target Leaf Spot,Target LS (53).jpg,Bacterial Pustule,0.52794075
+Target Leaf Spot,Target LS (54).jpg,Bacterial Pustule,0.9981694
+Target Leaf Spot,Target LS (55).jpg,Bacterial Pustule,0.99998903
+Target Leaf Spot,Target LS (56).jpg,Bacterial Pustule,0.9978695
+Target Leaf Spot,Target LS (57).jpg,Bacterial Pustule,0.9998883
+Target Leaf Spot,Target LS (58).jpg,Bacterial Pustule,0.88449806
+Target Leaf Spot,Target LS (59).jpg,Bacterial Pustule,0.99997044
+Target Leaf Spot,Target LS (6).jpg,Bacterial Pustule,0.9982692
+Target Leaf Spot,Target LS (60).jpg,Bacterial Pustule,0.9957782
+Target Leaf Spot,Target LS (61).jpg,Bacterial Pustule,0.9991393
+Target Leaf Spot,Target LS (62).jpg,Bacterial Pustule,0.9902811
+Target Leaf Spot,Target LS (63).jpg,Healthy Soybean Leaf,0.61545265
+Target Leaf Spot,Target LS (64).jpg,Bacterial Pustule,0.92985046
+Target Leaf Spot,Target LS (65).jpg,Bacterial Pustule,0.96992826
+Target Leaf Spot,Target LS (66).jpg,Bacterial Pustule,0.9987637
+Target Leaf Spot,Target LS (67).jpg,Bacterial Pustule,0.99931157
+Target Leaf Spot,Target LS (68).jpg,Bacterial Pustule,0.99674124
+Target Leaf Spot,Target LS (69).jpg,Bacterial Pustule,0.99947196
+Target Leaf Spot,Target LS (7).jpg,Bacterial Pustule,0.8523427
+Target Leaf Spot,Target LS (70).jpg,Bacterial Pustule,0.98169494
+Target Leaf Spot,Target LS (71).jpg,Bacterial Pustule,0.99994504
+Target Leaf Spot,Target LS (72).jpg,Bacterial Pustule,0.99984205
+Target Leaf Spot,Target LS (73).jpg,Bacterial Pustule,0.99758446
+Target Leaf Spot,Target LS (74).jpg,Bacterial Pustule,0.9769621
+Target Leaf Spot,Target LS (75).jpg,Bacterial Pustule,0.9582536
+Target Leaf Spot,Target LS (76).jpg,Bacterial Pustule,0.9991935
+Target Leaf Spot,Target LS (77).jpg,Yellow Mosaic,0.6365168
+Target Leaf Spot,Target LS (78).jpg,Bacterial Pustule,0.9999702
+Target Leaf Spot,Target LS (79).jpg,Yellow Mosaic,0.7624969
+Target Leaf Spot,Target LS (8).jpg,Yellow Mosaic,0.9520431
+Target Leaf Spot,Target LS (80).jpg,Yellow Mosaic,0.47621217
+Target Leaf Spot,Target LS (81).jpg,Bacterial Pustule,0.99994946
+Target Leaf Spot,Target LS (82).jpg,Bacterial Pustule,0.8966013
+Target Leaf Spot,Target LS (83).jpg,Bacterial Pustule,0.9852765
+Target Leaf Spot,Target LS (84).jpg,Bacterial Pustule,0.9998227
+Target Leaf Spot,Target LS (85).jpg,Bacterial Pustule,0.9897395
+Target Leaf Spot,Target LS (86).jpg,Bacterial Pustule,0.99114615
+Target Leaf Spot,Target LS (87).jpg,Bacterial Pustule,0.9999579
+Target Leaf Spot,Target LS (88).jpg,Bacterial Pustule,0.91800535
+Target Leaf Spot,Target LS (89).jpg,Bacterial Pustule,0.7721267
+Target Leaf Spot,Target LS (9).jpg,Bacterial Pustule,0.9973406
+Target Leaf Spot,Target LS (90).jpg,Bacterial Pustule,0.99164444
+Target Leaf Spot,Target LS (91).jpg,Bacterial Pustule,0.9938705
+Target Leaf Spot,Target LS (92).jpg,Bacterial Pustule,0.87674403
+Target Leaf Spot,Target LS (93).jpg,Bacterial Pustule,0.99990535
+Target Leaf Spot,Target LS (94).jpg,Bacterial Pustule,0.6303761
+Target Leaf Spot,Target LS (95).jpg,Bacterial Pustule,0.9523278
+Target Leaf Spot,Target LS (96).jpg,Bacterial Pustule,0.99065
+Target Leaf Spot,Target LS (97).jpg,Frogeye Leaf Spot,0.7398688
+Target Leaf Spot,Target LS (98).jpg,Bacterial Pustule,0.96628064
+Target Leaf Spot,Target LS (99).jpg,Bacterial Pustule,0.9999858

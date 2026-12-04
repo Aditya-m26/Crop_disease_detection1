@@ -1,0 +1,3 @@
+file,true_class,predicted_class,confidence
+Frogeye LS (62).jpg,Frogeye Leaf Spot,Bacterial Pustule,0.737
+Healthy (92).jpg,Healthy Soybean Leaf,Bacterial Pustule,0.704

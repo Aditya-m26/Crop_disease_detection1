@@ -19,9 +19,8 @@ __pycache__/
 .DS_Store
 Thumbs.db
 
-# Generated outputs
-outputs/
-build_cache/
+# Generated outputs are intentionally tracked
+# Do not add outputs/ or build_cache/ to the ignore list.
 
 # Logs
 *.log
